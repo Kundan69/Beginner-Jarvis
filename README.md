@@ -28,7 +28,7 @@ A Python-based Voice Assistant with:
 ## 1️ Clone the Repository
 
 ```bash
-git clone https://github.com/kundan69/BEGINNER_JARVIS.git
+git clone https://github.com/Kundan69/Beginner-Jarvis.git
 cd Beginner-Jarvis
 ```
 
